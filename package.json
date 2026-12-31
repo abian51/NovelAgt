@@ -1,0 +1,13 @@
+{
+  "name": "novelagt",
+  "private": true,
+  "description": "用 SQLite 分书管理长篇小说，跟踪人物、设定和伏笔，按原文核查矛盾。",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "novel": "node 工具/novel.mjs",
+    "test": "node --test --test-isolation=none \"开发/测试/*.test.mjs\"",
+    "export": "node 开发/发布.mjs"
+  }
+}
